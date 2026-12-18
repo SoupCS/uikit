@@ -1,0 +1,37 @@
+@layer ui {
+  :root {
+    --ui-color-background: #100e16;
+    --ui-color-surface: #1b1824;
+    --ui-color-surface-raised: #24202f;
+    --ui-color-field: #15121d;
+    --ui-color-text: #f4effa;
+    --ui-color-muted: #bdb3cd;
+    --ui-color-border: #3b344a;
+    --ui-color-control-border: #746783;
+    --ui-color-primary: #bd9dff;
+    --ui-color-primary-hover: #d0b8ff;
+    --ui-color-on-primary: #1d1330;
+    --ui-color-selected: #34264d;
+    --ui-color-selected-border: #aa88f0;
+    --ui-color-focus: #ebd9ff;
+    --ui-color-danger: #ffa3b5;
+
+    --ui-radius-sm: 10px;
+    --ui-radius-md: 14px;
+    --ui-radius-lg: 24px;
+    --ui-radius-pill: 999px;
+
+    --ui-space-1: 4px;
+    --ui-space-2: 8px;
+    --ui-space-3: 12px;
+    --ui-space-4: 16px;
+    --ui-space-5: 24px;
+    --ui-space-6: 32px;
+
+    --ui-font-family: system-ui, -apple-system, sans-serif;
+    --ui-font-size-sm: 14px;
+    --ui-font-size-md: 16px;
+
+    --ui-transition: 150ms ease;
+  }
+}

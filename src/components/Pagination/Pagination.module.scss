@@ -1,0 +1,21 @@
+@use '../../styles/mixins' as *;
+
+@layer ui {
+  .root {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ui-space-2);
+    font-family: var(--ui-font-family);
+
+    button {
+      min-width: 40px;
+      min-height: 40px;
+      border-radius: var(--ui-radius-sm);
+    }
+
+    button[aria-current='page'] {
+      @include selected;
+    }
+  }
+}

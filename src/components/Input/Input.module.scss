@@ -1,0 +1,52 @@
+@use '../../styles/mixins' as *;
+
+@layer ui {
+  .root {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ui-space-1);
+    font-family: var(--ui-font-family);
+  }
+
+  .label {
+    font-size: var(--ui-font-size-sm);
+    color: var(--ui-color-muted);
+  }
+
+  .field {
+    padding: 10px var(--ui-space-3);
+    min-width: 0;
+    font: inherit;
+    font-size: var(--ui-font-size-md);
+    color: var(--ui-color-text);
+    background: var(--ui-color-field);
+    border: 1px solid var(--ui-color-control-border);
+    border-radius: var(--ui-radius-md);
+
+    &::placeholder {
+      color: var(--ui-color-muted);
+      opacity: 1;
+    }
+
+    &:focus {
+      border-color: var(--input-focus-color, var(--ui-color-primary));
+      outline: 2px solid var(--input-focus-color, var(--ui-color-primary));
+      outline-offset: -2px;
+      background: var(--ui-color-surface);
+    }
+
+    &:disabled {
+      @include disabled;
+    }
+  }
+
+  .invalid {
+    --input-focus-color: var(--ui-color-danger);
+    border-color: var(--ui-color-danger);
+  }
+
+  .error {
+    font-size: var(--ui-font-size-sm);
+    color: var(--ui-color-danger);
+  }
+}

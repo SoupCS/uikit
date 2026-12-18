@@ -1,0 +1,36 @@
+@layer ui {
+  .root {
+    box-sizing: border-box;
+    width: min(440px, calc(100% - var(--ui-space-6)));
+    padding: var(--ui-space-5);
+    border: 1px solid var(--ui-color-control-border);
+    border-radius: var(--ui-radius-lg);
+    background: var(--ui-color-surface);
+    color: var(--ui-color-text);
+    font-family: var(--ui-font-family);
+    box-shadow: 0 24px 80px rgb(0 0 0 / 55%);
+
+    &::backdrop {
+      background: rgb(8 6 12 / 76%);
+    }
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--ui-space-4);
+    margin-bottom: var(--ui-space-4);
+
+    h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+
+    button {
+      min-width: 36px;
+      min-height: 36px;
+      font-size: 1.25rem;
+    }
+  }
+}
