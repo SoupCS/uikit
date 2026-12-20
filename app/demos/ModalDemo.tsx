@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button, Modal } from '../../src';
+import { Button, Modal } from '@ui';
 
 export function ModalDemo() {
   const [open, setOpen] = useState(false);

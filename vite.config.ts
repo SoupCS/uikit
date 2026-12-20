@@ -8,6 +8,11 @@ export default defineConfig({
     react(),
     dts({ include: ['src'], exclude: ['**/*.stories.tsx', '**/*.test.tsx'] }),
   ],
+  resolve: {
+    alias: {
+      '@ui': resolve(import.meta.dirname, 'src/index.ts'),
+    },
+  },
   css: {
     modules: {
       generateScopedName: (local, filename) => {

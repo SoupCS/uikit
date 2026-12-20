@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, type ReactNode } from 'react';
+import clsx from 'clsx';
 import { Button } from '../Button';
 import styles from './Modal.module.scss';
 
@@ -7,9 +8,10 @@ export interface ModalProps {
   title: string;
   onClose: () => void;
   children: ReactNode;
+  className?: string;
 }
 
-export function Modal({ open, title, onClose, children }: ModalProps) {
+export function Modal({ open, title, onClose, children, className }: ModalProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
@@ -27,7 +29,7 @@ export function Modal({ open, title, onClose, children }: ModalProps) {
   return (
     <dialog
       ref={dialogRef}
-      className={styles.root}
+      className={clsx(styles.root, className)}
       aria-labelledby={titleId}
       onClose={(event) => {
         if (open && !event.currentTarget.open) onClose();

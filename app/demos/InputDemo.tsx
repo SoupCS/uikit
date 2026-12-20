@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { Button, Input, Modal } from '../../src';
+import { Button, Input, Modal } from '@ui';
 
 function FormExample() {
   const [preview, setPreview] = useState<{ name: string; email: string } | null>(null);

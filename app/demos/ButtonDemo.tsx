@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button } from '../../src';
+import { Button } from '@ui';
 
 export function ButtonDemo() {
   const [clicks, setClicks] = useState(0);

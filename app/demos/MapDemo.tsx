@@ -1,4 +1,4 @@
-import { MapView } from '../../src';
+import { MapView } from '@ui';
 
 const mapKey = import.meta.env.VITE_2GIS_MAPGL_KEY?.trim();
 

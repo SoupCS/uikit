@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Pagination } from '../../src';
+import { Pagination } from '@ui';
 
 const items = ['Ручка', 'Карандаш', 'Линейка', 'Ластик', 'Тетрадь', 'Альбом', 'Папка', 'Блокнот', 'Маркеры'];
 const pageSize = 3;
